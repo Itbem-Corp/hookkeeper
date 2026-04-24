@@ -1,0 +1,38 @@
+[
+  {
+    "email": "test@example.com",
+    "timestamp": "2026-04-19T07:14:19.668Z"
+  },
+  {
+    "email": "andres@itbem.com",
+    "timestamp": "2026-04-19T11:26:28.742Z"
+  },
+  {
+    "email": "test_1776770599986@example.com",
+    "timestamp": "2026-04-21T11:23:20.307Z"
+  },
+  {
+    "email": "test_1776770672601@example.com",
+    "timestamp": "2026-04-21T11:24:32.665Z"
+  },
+  {
+    "email": "test_1776770687916@example.com",
+    "timestamp": "2026-04-21T11:24:47.961Z"
+  },
+  {
+    "email": "test_1776770703529@example.com",
+    "timestamp": "2026-04-21T11:25:03.577Z"
+  },
+  {
+    "email": "test_1776770903925@example.com",
+    "timestamp": "2026-04-21T11:28:24.154Z"
+  },
+  {
+    "email": "test_1776771065133@example.com",
+    "timestamp": "2026-04-21T11:31:05.373Z"
+  },
+  {
+    "email": "test_1776771356721@example.com",
+    "timestamp": "2026-04-21T11:35:56.769Z"
+  }
+]
