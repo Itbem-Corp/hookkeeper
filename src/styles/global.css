@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ink text-slate-100 antialiased;
+  background-image: radial-gradient(circle at top, rgba(139, 92, 246, 0.14), transparent 30%);
+}
+
+.section-shell {
+  @apply mx-auto max-w-6xl px-6;
+}
+
+.card {
+  @apply rounded-3xl border border-white/10 bg-white/5 backdrop-blur;
+}
+
+.eyebrow {
+  @apply inline-flex items-center rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm;
+  color: rgb(186 230 253);
+}
