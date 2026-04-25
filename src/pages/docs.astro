@@ -1,0 +1,49 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Footer from '../components/Footer.astro';
+
+const steps = [
+  'Create a HookKeeper account and register your webhook endpoint.',
+  'Point Stripe, GitHub, or your app provider to the generated ingest URL.',
+  'Configure retry policy and where alerts should land, email, Slack, or both.',
+  'Watch live delivery logs and fix failing endpoints before customers notice.',
+];
+---
+
+<Layout
+  title="HookKeeper Docs"
+  description="Quick start docs for monitoring webhooks with HookKeeper."
+>
+  <section class="section-shell py-16">
+    <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
+      <div>
+        <span class="eyebrow">Docs</span>
+        <h1 class="mt-4 text-4xl font-semibold tracking-tight text-white md:text-5xl">
+          Get webhook monitoring live in minutes.
+        </h1>
+        <p class="mt-4 text-lg text-slate-300">
+          HookKeeper is intentionally simple. Connect an endpoint, enable alerts, and keep moving.
+        </p>
+      </div>
+      <div class="card p-8">
+        <ol class="space-y-4 text-slate-300">
+          {steps.map((step, index) => (
+            <li class="flex gap-4">
+              <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/10 text-sm font-semibold text-white">
+                {index + 1}
+              </span>
+              <span class="pt-1">{step}</span>
+            </li>
+          ))}
+        </ol>
+        <div class="mt-8 rounded-2xl border border-sky-400/20 bg-sky-400/10 p-5">
+          <p class="text-sm uppercase tracking-[0.3em] text-sky-200">MVP note</p>
+          <p class="mt-3 leading-7 text-slate-100">
+            The first release focuses on the highest-signal workflows for Stripe and GitHub, with more integrations to follow once early users validate demand.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Footer />
+</Layout>

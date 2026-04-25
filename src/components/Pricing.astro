@@ -1,0 +1,87 @@
+---
+const plans = [
+  {
+    name: 'Free',
+    price: '$0',
+    cadence: '/mo',
+    endpoints: '3 endpoints',
+    description: 'For side projects that need visibility before they need a DevOps budget.',
+    features: ['Real-time event feed', 'Basic retries', 'Email alerts'],
+    cta: 'Start free',
+    href: 'https://app.hookkeeper.com/signup',
+    featured: false,
+  },
+  {
+    name: 'Pro',
+    price: '$9',
+    cadence: '/mo',
+    endpoints: '10 endpoints',
+    description: 'For founders with production traffic and zero patience for missed events.',
+    features: ['Everything in Free', 'Slack alerts', 'Stripe + GitHub integrations'],
+    cta: 'Choose Pro',
+    href: 'https://app.hookkeeper.com/signup?plan=pro',
+    featured: true,
+  },
+  {
+    name: 'Team',
+    price: '$29',
+    cadence: '/mo',
+    endpoints: '50 endpoints',
+    description: 'For growing SaaS teams that need shared visibility and calmer on-call nights.',
+    features: ['Everything in Pro', 'Shared workspaces', 'Priority support'],
+    cta: 'Talk to sales',
+    href: 'mailto:founders@hookkeeper.com',
+    featured: false,
+  },
+];
+---
+
+<section id="pricing" class="section-shell py-20">
+  <div class="max-w-2xl">
+    <span class="eyebrow">Simple pricing</span>
+    <h2 class="mt-4 text-3xl font-semibold tracking-tight text-white md:text-4xl">
+      Start free, upgrade when webhook volume turns serious.
+    </h2>
+  </div>
+
+  <div class="mt-12 grid gap-6 lg:grid-cols-3">
+    {plans.map((plan) => (
+      <article class:list={[
+        'card flex h-full flex-col p-8',
+        plan.featured && 'border-glow/50 bg-glow/10 shadow-glow'
+      ]}>
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <h3 class="text-2xl font-semibold text-white">{plan.name}</h3>
+            <p class="mt-2 text-slate-300">{plan.description}</p>
+          </div>
+          {plan.featured && <span class="rounded-full bg-mint/20 px-3 py-1 text-sm text-mint">Popular</span>}
+        </div>
+        <div class="mt-8 flex items-end gap-2">
+          <span class="text-5xl font-semibold text-white">{plan.price}</span>
+          <span class="pb-1 text-slate-400">{plan.cadence}</span>
+        </div>
+        <p class="mt-3 text-sm uppercase tracking-[0.3em] text-sky-200">{plan.endpoints}</p>
+        <ul class="mt-8 space-y-3 text-slate-300">
+          {plan.features.map((feature) => (
+            <li class="flex items-center gap-3">
+              <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-white/10 text-mint">✓</span>
+              <span>{feature}</span>
+            </li>
+          ))}
+        </ul>
+        <a
+          href={plan.href}
+          class:list={[
+            'mt-10 inline-flex items-center justify-center rounded-full px-5 py-3 font-semibold transition',
+            plan.featured
+              ? 'bg-mint text-slate-950 hover:bg-emerald-300'
+              : 'border border-white/15 bg-white/5 text-white hover:bg-white/10'
+          ]}
+        >
+          {plan.cta}
+        </a>
+      </article>
+    ))}
+  </div>
+</section>
